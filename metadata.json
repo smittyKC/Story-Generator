@@ -1,0 +1,6 @@
+{
+  "name": "Story Generator",
+  "description": "An interactive filmmaking and screenwriting card game to randomize, browse, and assemble story prompts, characters, and Pick Three pitches.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

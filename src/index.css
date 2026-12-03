@@ -1,0 +1,58 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Bricolage Grotesque", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  body {
+    font-family: var(--font-sans);
+    background-color: #131417;
+    color: #f5f3ee;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-display);
+  }
+}
+
+/* Subtle diagonal clapperboard slate stripes for card headers */
+.slate-stripes {
+  background-image: repeating-linear-gradient(
+    -55deg,
+    #1c1e24,
+    #1c1e24 10px,
+    #e8e4da 10px,
+    #e8e4da 20px
+  );
+}
+
+.slate-stripes-subtle {
+  background-image: repeating-linear-gradient(
+    -55deg,
+    rgba(28, 30, 36, 0.92),
+    rgba(28, 30, 36, 0.92) 9px,
+    rgba(232, 228, 218, 0.16) 9px,
+    rgba(232, 228, 218, 0.16) 18px
+  );
+}
+
+/* Print stylesheet for the Story Prompt Sheet */
+@media print {
+  body {
+    background: #ffffff !important;
+    color: #111827 !important;
+  }
+  .no-print {
+    display: none !important;
+  }
+  .print-sheet {
+    border: none !important;
+    box-shadow: none !important;
+    background: #ffffff !important;
+    color: #111827 !important;
+    padding: 0 !important;
+  }
+}
